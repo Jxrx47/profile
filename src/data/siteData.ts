@@ -131,11 +131,10 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
 ];
 
 export const CONTACT_INFO = {
-  phoneDisplay: '02-123-4567',
-  phoneHref: 'tel:021234567',
-  email: 'contact@myprofile.in.th',
-  emailHref: 'mailto:contact@myprofile.in.th',
-  address: '123 ถนนสุขุมวิท กรุงเทพมหานคร',
+  phoneDisplay: '080-073-2613',
+  phoneHref: 'tel:080-073-2613',
+  email: 'denphanth@gmail.com',
+  address: '448 ถนนเกาะโพธิ์-สามแยก ชลบุรี',
   hoursDays: 'จันทร์ - ศุกร์',
   hoursTime: '09:00 - 18:00 น.',
   startingPrice: 'ราคาเริ่มต้น 1,500 บาท',
