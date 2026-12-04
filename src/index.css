@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6B4DF7;
+  --color-on-primary: #FFFFFF;
+  --color-primary-soft: #F0F1FF;
+  --color-on-primary-soft: #181A1C;
+  --color-secondary: #E07D47;
+  --color-on-secondary: #181A1C;
+  --color-tertiary: #4EAC6D;
+  --color-on-tertiary: #181A1C;
+  --color-background: #FFFFFF;
+  --color-on-background: #181A1C;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #181A1C;
+  --color-surface-2: #F3F5F7;
+  --color-on-surface-2: #181A1C;
+  --color-ink: #181A1C;
+  --color-ink-2: #66686D;
+  --color-line: #E2E4E7;
+  --color-inverse: #1C1E20;
+  --color-on-inverse: #FFFFFF;
+  --color-success: #159A49;
+  --color-warning: #C97D00;
+  --color-danger: #D32F34;
+
+  --font-display: "Figtree", "Noto Sans Thai", system-ui, sans-serif;
+  --font-headline: "Figtree", "Noto Sans Thai", system-ui, sans-serif;
+  --font-title: "Figtree", "Noto Sans Thai", system-ui, sans-serif;
+  --font-body: "Figtree", "Noto Sans Thai", system-ui, sans-serif;
+  --font-label: "Figtree", "Noto Sans Thai", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Figtree", "Noto Sans Thai", system-ui, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

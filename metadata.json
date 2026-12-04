@@ -1,0 +1,6 @@
+{
+  "name": "MyProfile — บริการพัฒนาเว็บไซต์โปรไฟล์และเรซูเม่ดิจิทัล",
+  "description": "สร้างตัวตนบนโลกออนไลน์อย่างมืออาชีพด้วยบริการพัฒนาเว็บไซต์โปรไฟล์ส่วนตัวและเรซูเม่ดิจิทัล เริ่มต้นเพียง 1,500 บาท",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
